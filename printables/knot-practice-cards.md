@@ -23,7 +23,7 @@
 
 ## Card 2 — Palomar Knot
 
-**Use for:** hooks and lures, especially with braided line. Very strong and easy to check.
+**Use for:** hooks and lures, especially with braided line. Known as a strong, reliable choice, and easy to check.
 
 **Steps**
 1. Double about six inches of line into a loop.
@@ -84,7 +84,7 @@
 ## Strength notes
 
 - The clinch is quick but less reliable with slippery braid.
-- The Palomar is one of the strongest simple knots and great for braid.
+- The Palomar is known as a strong, reliable simple knot and works well with braid.
 - The loop knot trades a little strength for better lure action.
 - The double uni is a workhorse for joining lines; practice it until the knots meet neatly.
 

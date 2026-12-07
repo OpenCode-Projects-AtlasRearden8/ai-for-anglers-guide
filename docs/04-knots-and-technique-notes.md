@@ -7,7 +7,7 @@ Knots are the part of fishing that feels like homework and is actually the highe
 You do not need a wall of knots. Most casual anglers can fish a lifetime with a small set done well. Learn these four, in this order:
 
 1. **Improved clinch knot** — ties line to a hook, lure, or swivel. Simple, strong, and the first knot most people learn.
-2. **Palomar knot** — ties line to a hook or lure with a doubled line. Very strong and easy to check. Great for braid.
+2. **Palomar knot** — ties line to a hook or lure with a doubled line. Known as a strong, reliable choice, and easy to check. Works well with braid.
 3. **Loop knot** — leaves a small open loop so a lure can move freely. Good for crankbaits and jigs.
 4. **Double uni knot** — joins two lines of different types or sizes, like braid to a leader.
 

@@ -1,12 +1,13 @@
 {
   "name": "ai-for-anglers-guide",
   "version": "1.0.0",
-  "description": "A warm, plain-English beginner manual for using AI to plan fishing trips, check state rules, practice knots, and keep catch logs.",
+  "description": "A warm, plain-English beginner manual for using AI to plan fishing trips, check official rules, practice knots, identify fish, and keep catch logs.",
   "license": "MIT",
   "author": "Asdale Dynamics, LLC",
   "private": true,
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "build:guide": "node tools/build-guide.js"
   },
   "keywords": [
     "fishing",
@@ -14,6 +15,7 @@
     "beginner-guide",
     "ai",
     "fishing-regulations",
-    "catch-log"
+    "catch-log",
+    "fish-identification"
   ]
 }

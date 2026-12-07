@@ -41,7 +41,7 @@
 - [ ] Layers for the season
 - [ ] Rain shell
 - [ ] Closed-toe shoes or wading boots
-- [ ] Life jacket (required in any small boat, every time)
+- [ ] Life jacket (wear one in any small boat, every time)
 
 ## 3. Tackle bag
 

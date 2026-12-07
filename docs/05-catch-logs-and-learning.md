@@ -111,4 +111,4 @@ The same humility applies to fishing advice in general. Anyone who promises you 
 
 That is the loop: plan, fish, log, review, adjust. Do it a few times and you will notice you are making better decisions without buying a single new lure.
 
-Back to the start: [How to use AI like a friend](01-how-to-use-ai-like-a-friend.md) or grab the [catch-log template](../printables/catch-log-template.md).
+Next: [Fish ID without guessing](06-fish-id-without-guessing.md) — because a log is only as good as the species name on it. Back to the start: [How to use AI like a friend](01-how-to-use-ai-like-a-friend.md), or grab the [catch-log template](../printables/catch-log-template.md).

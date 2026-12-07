@@ -96,7 +96,7 @@ Some answers should make you slow down:
 - A lake name that matches a different lake in another county.
 - A rule that sounds too generous. If a limit seems surprisingly high, verify it twice.
 
-When in doubt, release the fish and call the local office. A released fish cannot be a violation, and a phone call is cheaper than a citation.
+When in doubt, release the fish and call the local office. Releasing it is usually the safer choice, though it does not undo a closed season or a gear violation. A phone call is cheaper than a citation.
 
 ## Invasive species and moving water
 

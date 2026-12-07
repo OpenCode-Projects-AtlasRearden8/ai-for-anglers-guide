@@ -60,7 +60,7 @@ If a tool asks you to create an account, read what it stores. Many free chatbots
 
 The agency always wins. If the chatbot says the crappie limit is 25 and the official page says 15, the answer is 15. Do not argue with the page, and do not "average" the two. Close the chatbot, trust the official source, and if you want to understand why, ask the agency's published regulation summary or call the local office.
 
-If you cannot find the rule on an official page, treat it as unknown. Unknown means you do not keep the fish until you have confirmed the rule. A fish returned to the water is never a citation.
+If you cannot find the rule on an official page, treat it as unknown. Unknown means you do not keep the fish until you have confirmed the rule. Releasing the fish is usually the safer choice when the rule is unclear, though it does not undo a closed season or illegal gear.
 
 ## A realistic first session
 
